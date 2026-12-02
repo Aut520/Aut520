@@ -1,62 +1,13 @@
-```console
-root@ubuntu ~ $ whoami
-Aut
+### Hi, I'm Aut 👋
 
-root@ubuntu ~ $ cat stack.toml
-[primary]
-language = "rust"
-share    = "~80%"          # systems · tools · code meant to last
+Systems & Android developer, mostly writing **Rust**, **C**, and **Kotlin**.
+Most of my work lives in private repos, while a few Linux & Android projects stay public here.
 
-[day_to_day]
-kotlin = "android · jvm · lsposed"
-java   = "jvm"
-php    = "sites · glue · wordpress"
+- 🦀 **Linux Desktop** — building [rmechrevo](https://github.com/Aut520/rmechrevo), a native Rust + Tauri 2 hardware control center for Uniwill laptops
+- 🐧 **Android Kernel** — maintaining [GKI_KernelSU_SUSFS](https://github.com/Aut520/GKI_KernelSU_SUSFS), an automated GKI builder with KernelSU, SuSFS & ZRAM tweaks
+- 📱 **HyperOS** — shipping [HyperCapsule](https://github.com/Aut520/HyperCapsule) and contributing to [HyperCeiler](https://github.com/Aut520/HyperCeiler)
+- 📝 **Links** — [autkc.com](https://autkc.com) · [Bilibili](https://space.bilibili.com/646034036) · [Issues](https://github.com/Aut520/Aut520/issues)
 
-[when_needed]
-go   = "light"
-html = "light"
-
-root@ubuntu ~ $ ls -la ~/work --visibility=public
-drwxr-xr-x  HyperCapsule/    HyperOS dual-capsule · Kotlin · LSPosed
-..........
-30+ private repos             ← main workshop (rust lives here)
-
-root@ubuntu ~ $ cat <<'EOF'
-> write rust by default
-> ship modules when HyperOS asks
-> publish notes when they earn a slot
-> EOF
-
-root@ubuntu ~ $ open autkc.com
-root@ubuntu ~ $ █
-```
-
-<br>
-
-| | |
-|:--|:--|
-| **Public work** | [HyperCapsule](https://github.com/Aut520/HyperCapsule) |
-| **Blog** | [autkc.com](https://autkc.com) |
-| **Video** | [Bilibili · Aut](https://space.bilibili.com/646034036) |
-| **Contact** | [Issues on this repo](https://github.com/Aut520/Aut520/issues) |
-
-<br>
-
-```rust
-//! Aut · Aut520 — profile as source
-
-const NAME: &str = "Aut";
-const FOCUS: &str = "Rust (~80%), mostly private";
-
-fn main() {
-    // public GitHub is the shelf, not the workshop
-    // HyperCapsule sits on the shelf
-    // the rest stays in private crates & repos
-}
-```
-
-<div align="center">
-
-<sub>Rust-first · private by default · Aut</sub>
-
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,c,kotlin,java,ts,vue,tauri,linux,android&theme=dark" alt="Tech Stack" />
+</p>
