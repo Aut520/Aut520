@@ -1,5 +1,7 @@
-### Hi, I'm Aut 👋
+```rust
+const NAME: &str = "Aut";
+const STACK: &[&str] = &["Rust", "C", "Kotlin", "Linux", "Android"];
+const SITE: &str = "https://autkc.com";
+```
 
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,c,kotlin,java,ts,vue,tauri,linux,android&theme=dark" alt="Tech Stack" />
-</p>
+<div align="right"><sub><a href="https://autkc.com">Blog</a></sub></div>
